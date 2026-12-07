@@ -14,10 +14,10 @@
 const SITE_NAME = "Restoration Pros";
 
 /** Domain printed on the share image. No https:// and no path. */
-const SITE_DOMAIN = "example.com";
+const SITE_DOMAIN = "restorationpros.co";
 
 /** Public site origin, no trailing slash. Used for the sitemap and link previews. */
-const SITE_ORIGIN = "https://example.com";
+const SITE_ORIGIN = "https://restorationpros.co";
 
 const SITE_DESCRIPTION =
   "Find historic home restoration contractors in the United States. Search by city and specialty. Free for homeowners.";

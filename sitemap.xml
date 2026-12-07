@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://example.com/</loc>
+    <loc>https://restorationpros.co/</loc>
   </url>
   <url>
-    <loc>https://example.com/contractors.html</loc>
+    <loc>https://restorationpros.co/contractors.html</loc>
   </url>
   <url>
-    <loc>https://example.com/?city=boston</loc>
+    <loc>https://restorationpros.co/?city=boston</loc>
   </url>
   <url>
-    <loc>https://example.com/?city=philadelphia</loc>
+    <loc>https://restorationpros.co/?city=philadelphia</loc>
   </url>
   <url>
-    <loc>https://example.com/?city=pittsburgh</loc>
+    <loc>https://restorationpros.co/?city=pittsburgh</loc>
   </url>
   <url>
-    <loc>https://example.com/?city=buffalo</loc>
+    <loc>https://restorationpros.co/?city=buffalo</loc>
   </url>
 </urlset>

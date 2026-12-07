@@ -43,8 +43,8 @@ All of these live in `js/config.js`:
 | Constant | Purpose |
 | --- | --- |
 | `SITE_NAME` | Site name. The pages read it when they load. |
-| `SITE_DOMAIN` | Domain text on the share image, such as `example.com` |
-| `SITE_ORIGIN` | Public origin with no trailing slash, such as `https://example.com` |
+| `SITE_DOMAIN` | Domain text on the share image. Current value: `restorationpros.co` |
+| `SITE_ORIGIN` | Public origin with no trailing slash. Current value: `https://restorationpros.co` |
 | `SITE_DESCRIPTION` | Default description for link previews |
 | `STRIPE_FEATURED_LINK` | Checkout URL for the Get Featured button. Placeholder: `#` |
 | `CONTACT_EMAIL` | Inbox for the free-listing form. |
