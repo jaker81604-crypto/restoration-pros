@@ -11,13 +11,13 @@
    in the browser, so the visible name updates even before you re-run it.
 */
 
-const SITE_NAME = "Restoration Pros";
+const SITE_NAME = "Craft & Cornice";
 
 /** Domain printed on the share image. No https:// and no path. */
-const SITE_DOMAIN = "restorationpros.co";
+const SITE_DOMAIN = "craftandcornice.com";
 
 /** Public site origin, no trailing slash. Used for the sitemap and link previews. */
-const SITE_ORIGIN = "https://restorationpros.co";
+const SITE_ORIGIN = "https://craftandcornice.com";
 
 const SITE_DESCRIPTION =
   "Find historic home restoration contractors in the United States. Search by city and specialty. Free for homeowners.";

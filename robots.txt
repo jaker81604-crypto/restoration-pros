@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://restorationpros.co/sitemap.xml
+Sitemap: https://craftandcornice.com/sitemap.xml
