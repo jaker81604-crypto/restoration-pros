@@ -1,0 +1,55 @@
+[
+  {
+    "example": true,
+    "name": "Example Window Workshop",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": ["windows", "carpentry/millwork"],
+    "website": "https://example.com/example-window-workshop",
+    "phone": "555-0100",
+    "description": "Sample listing only, so the featured card layout can be checked. This is not a real contractor, and the phone number is not in service.",
+    "source_url": "https://example.com/example-window-workshop",
+    "verified_date": "2026-01-15",
+    "featured": true,
+    "featured_until": "2027-12-31"
+  },
+  {
+    "example": true,
+    "name": "Sample Plaster Studio",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": ["plaster", "paint"],
+    "website": "https://example.com/sample-plaster-studio",
+    "phone": "555-0101",
+    "description": "Placeholder card for the basic listing style, shown after a featured listing in the same city. Not a real business.",
+    "source_url": "https://example.com/sample-plaster-studio",
+    "verified_date": "2026-02-02",
+    "featured": false
+  },
+  {
+    "example": true,
+    "name": "Demo Masonry Co.",
+    "city": "Charleston",
+    "state": "SC",
+    "specialties": ["masonry", "general restoration"],
+    "website": "https://example.com/demo-masonry",
+    "phone": "555-0102",
+    "description": "Fictional masonry listing used to preview a second city link. Do not contact this business; it does not exist.",
+    "source_url": "https://example.com/demo-masonry",
+    "verified_date": "2026-03-01",
+    "featured": true
+  },
+  {
+    "example": true,
+    "name": "Placeholder Mill & Paint",
+    "city": "Savannah",
+    "state": "GA",
+    "specialties": ["carpentry/millwork", "paint", "other"],
+    "website": "https://example.com/placeholder-mill",
+    "phone": "555-0103",
+    "description": "Another made-up card, so search and the Savannah city link can be checked before real listings are added.",
+    "source_url": "https://example.com/placeholder-mill",
+    "verified_date": "2026-03-10",
+    "featured": false
+  }
+]

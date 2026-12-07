@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4efe6">
+  <!-- site-meta -->
+  <title>Restoration Pros — Historic home restoration contractors</title>
+  <meta name="description" content="Find historic home restoration contractors in the United States. Search by city and specialty. Free for homeowners.">
+  <link rel="canonical" href="https://example.com/">
+  <meta property="og:site_name" content="Restoration Pros">
+  <meta property="og:title" content="Restoration Pros — Historic home restoration contractors">
+  <meta property="og:description" content="Find historic home restoration contractors in the United States. Search by city and specialty. Free for homeowners.">
+  <meta property="og:image" content="https://example.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Restoration Pros, historic home restoration contractors">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Restoration Pros — Historic home restoration contractors">
+  <meta name="twitter:description" content="Find historic home restoration contractors in the United States. Search by city and specialty. Free for homeowners.">
+  <meta name="twitter:image" content="https://example.com/assets/og-image.png">
+  <!-- /site-meta -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="preload" href="assets/fonts/fraunces-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#filters">Skip to search</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+          <path d="M4 14.5 16 4.5 28 14.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M7.5 13.2V27h17V13.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M13.5 27v-6.5h5V27" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        </svg>
+        <span data-site-name>Restoration Pros</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Directory</a>
+        <a href="contractors.html">For contractors</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Historic homes</p>
+        <h1 id="hero-heading">Restoration contractors for old houses</h1>
+        <p class="lede" id="hero-lede">Browse free by city and specialty. Listings come from each business’s public website.</p>
+        <form id="filters" class="filters" role="search" aria-label="Filter listings" autocomplete="off">
+          <div class="field">
+            <label for="q">Search</label>
+            <input id="q" name="q" type="search" placeholder="Name or keyword" enterkeyhint="search">
+          </div>
+          <div class="field">
+            <label for="city">City</label>
+            <select id="city" name="city">
+              <option value="">All cities</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="specialty">Specialty</label>
+            <select id="specialty" name="specialty">
+              <option value="">All specialties</option>
+              <option value="windows">Windows</option>
+              <option value="plaster">Plaster</option>
+              <option value="masonry">Masonry</option>
+              <option value="roofing">Roofing</option>
+              <option value="carpentry/millwork">Carpentry / millwork</option>
+              <option value="paint">Paint</option>
+              <option value="general restoration">General restoration</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="clear-row">
+            <button type="button" id="clear-filters" class="text-button" hidden>Clear filters</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="wrap" id="listings" aria-labelledby="listings-heading">
+      <h2 id="listings-heading" class="sr-only">Listings</h2>
+      <noscript>
+        <p class="notice">Turn on JavaScript to browse and search the listings.</p>
+      </noscript>
+      <p id="status" class="status" role="status">Loading listings…</p>
+      <p id="sample-note" class="notice" role="note" hidden>These cards are sample listings so the layout can be reviewed. They are not real businesses.</p>
+      <div id="listing-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-name"><span data-site-name>Restoration Pros</span></p>
+      <p>Listings are gathered from businesses’ public websites. <a href="contractors.html#listing-form">Contractors can request changes or removal</a>.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/directory.js"></script>
+  <!--
+    GoatCounter analytics (optional, off until you uncomment the script).
+    1. Create a site at https://www.goatcounter.com/ and copy your site code.
+    2. Replace YOURCODE in the script below.
+    3. Remove the comment markers around the script tag only.
+    4. Delete this whole comment if you do not want a visitor count.
+  <script data-goatcounter="https://YOURCODE.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+  -->
+</body>
+</html>
