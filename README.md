@@ -47,10 +47,10 @@ All of these live in `js/config.js`:
 | `SITE_ORIGIN` | Public origin with no trailing slash, such as `https://example.com` |
 | `SITE_DESCRIPTION` | Default description for link previews |
 | `STRIPE_FEATURED_LINK` | Checkout URL for the Get Featured button. Placeholder: `#` |
-| `CONTACT_EMAIL` | Inbox for the free-listing form. Placeholder: `REPLACE_ME@example.com` |
+| `CONTACT_EMAIL` | Inbox for the free-listing form. |
 | `FEATURED_MONTHLY_PRICE` | Price shown on the contractors page. Default: `$39/month` |
 
-The form posts to [FormSubmit](https://formsubmit.co/) at `CONTACT_EMAIL`. It includes a honeypot field. The first time someone submits, FormSubmit emails that address a confirmation link. After it is confirmed, submissions redirect to `thanks.html`.
+The form posts to [FormSubmit](https://formsubmit.co/) at `CONTACT_EMAIL`. It includes a honeypot field. FormSubmit sends a one-time activation email to that address on the first submission. The owner must click the link in that email. After it is confirmed, submissions redirect to `thanks.html`.
 
 After changing the name, domain, description, or price, refresh the share image and the tags that crawlers read (they do not run the site’s JavaScript):
 

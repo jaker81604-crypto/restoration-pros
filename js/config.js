@@ -26,6 +26,6 @@ const SITE_DESCRIPTION =
 const STRIPE_FEATURED_LINK = "#";
 
 /** FormSubmit delivers the free-listing form to this address. */
-const CONTACT_EMAIL = "REPLACE_ME@example.com";
+const CONTACT_EMAIL = "restorationpros.help@gmail.com";
 
 const FEATURED_MONTHLY_PRICE = "$39/month";
