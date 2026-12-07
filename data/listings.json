@@ -1,0 +1,1075 @@
+[
+  {
+    "name": "Olde Bostonian",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "windows",
+      "carpentry/millwork",
+      "paint",
+      "general restoration"
+    ],
+    "website": "https://olde-bostonian.com/",
+    "phone": "617-282-9300",
+    "description": "Boston shop, working since 1980, that restores old wood windows and doors and does paint stripping, custom woodworking and trim.",
+    "source_url": "https://olde-bostonian.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Bach Woodcraft, LLC",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "windows",
+      "carpentry/millwork"
+    ],
+    "website": "https://bachwoodcraft.com/",
+    "description": "Woodworking shop serving Greater Boston that restores and replicates historic window sash, doors and entries and builds traditional stairs.",
+    "source_url": "https://bachwoodcraft.com/about/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Whole Window",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "windows"
+    ],
+    "website": "https://www.wholewindow.com/service-area/boston",
+    "phone": "(617) 982-1211",
+    "description": "Repair-only wood window specialist that fixes rot, sash cords, pulleys and glass in Boston's old houses and historic districts.",
+    "source_url": "https://www.wholewindow.com/service-area/boston",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Good Window Works",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "windows"
+    ],
+    "website": "https://goodwindowworks.com/",
+    "phone": "(857) 226-0007",
+    "description": "Family-owned window repair company that splices matched wood into rotted sills, sash and frames and offers historic window restoration.",
+    "source_url": "https://goodwindowworks.com/rotten-wood-window-repair/boston-ma",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "D.P. Autio Co.",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "plaster"
+    ],
+    "website": "https://dpautioornamentalplaster.com/",
+    "phone": "(978) 952 2644",
+    "description": "Ornamental plaster preservation firm, based in Littleton, MA, that restores damaged plaster cornices, medallions and ceiling details in older buildings.",
+    "source_url": "https://dpautioornamentalplaster.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "C. Costello Masonry & Restoration",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "masonry",
+      "roofing"
+    ],
+    "website": "https://www.costellomasonry.com/",
+    "phone": "(617) 938-9035",
+    "description": "Boston masonry firm that does historical restoration work such as repointing, brownstone repair, brick replacement and slate and copper work.",
+    "source_url": "https://www.costellomasonry.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "R. Buckley Construction, Inc.",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "masonry"
+    ],
+    "website": "https://www.rbuckleymasonry.com/",
+    "phone": "617-283-6691",
+    "description": "Greater Boston masonry contractor focused on historic masonry restoration, including lime-mortar repointing, stone repair and facade preservation.",
+    "source_url": "https://www.rbuckleymasonry.com/historical-masonry",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "JMS Masonry & Restoration",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "masonry"
+    ],
+    "website": "https://www.jmsmasonryma.com/",
+    "phone": "781-435-0498",
+    "description": "Masonry restoration company that restores Boston brownstones using reclaimed or custom-matched brick and mortar.",
+    "source_url": "https://www.jmsmasonryma.com/restoring-historic-brownstones",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Metropolitan Restoration & Waterproofing Corp.",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "masonry",
+      "roofing",
+      "windows",
+      "carpentry/millwork"
+    ],
+    "website": "https://mrwc.com/",
+    "phone": "617-282-7663",
+    "description": "Boston restoration contractor handling historic masonry and stone repointing, slate and copper roofing, millwork restoration and historic window restoration.",
+    "source_url": "https://mrwc.com/our-services/historic-restoration/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Art Slate Roofing",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://artslateroofing.com/",
+    "phone": "617-913-1130",
+    "description": "Family-run roofer based in Malden, MA, that works in slate and copper and does historic roof restoration across Greater Boston.",
+    "source_url": "https://artslateroofing.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Boston Cornice & Gutter, LLC",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "roofing",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.bostoncornice.com/",
+    "phone": "617-775-8899",
+    "description": "Dorchester restoration contractor and preservation consultant for period homes, covering slate roofing, copper gutters and eave cornices, and interior and exterior millwork.",
+    "source_url": "https://www.bostoncornice.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Crown Contracting",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "roofing",
+      "masonry"
+    ],
+    "website": "https://www.ccroof.com/",
+    "phone": "617-894-8686",
+    "description": "Dedham-based roofer serving Greater Boston since 1984 that restores historical slate and copper roofs and does masonry and brick repair.",
+    "source_url": "https://www.ccroof.com/services/historical-roofing",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Nova Roofing & Restorations",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://www.novarestorations.com/",
+    "phone": "(781) 407-9112",
+    "description": "Multi-generation roofing and restoration company in Dedham, MA, trusted by Boston-area historic committees for historically accurate slate and sheet-metal roof work.",
+    "source_url": "https://www.novarestorations.com/historic",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "The Joinery Shop",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "carpentry/millwork"
+    ],
+    "website": "https://thejoineryshop.com/",
+    "phone": "617-241-5513",
+    "description": "Boston architectural woodworking shop, founded in 1994, that builds custom millwork and doors and refinishes and rebuilds period woodwork, windows and moldings.",
+    "source_url": "https://thejoineryshop.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Arteriors",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "paint"
+    ],
+    "website": "https://www.arteriors.net/",
+    "phone": "508-655-1942",
+    "description": "Decorative painting studio that recreates historic stencils, faux wood grain, gold leaf and trompe l'oeil finishes for historic restoration projects in the Boston area.",
+    "source_url": "https://www.arteriors.net/collections/historical-interior-finishes",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Dipierro Construction",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "general restoration",
+      "masonry",
+      "carpentry/millwork",
+      "plaster",
+      "roofing"
+    ],
+    "website": "https://www.dipierroconstruction.com/",
+    "phone": "(617) 592-6447",
+    "description": "Greater Boston contractor that renovates and restores historic brownstones, including period-accurate repointing, windows, millwork, plaster and slate or copper roofs.",
+    "source_url": "https://www.dipierroconstruction.com/brownstone",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Abacus Builders",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "general restoration"
+    ],
+    "website": "https://abacusbuilders.com/",
+    "phone": "617-269-1213",
+    "description": "Boston builder that restores and re-imagines 19th-century row houses and brownstones in neighborhoods like Beacon Hill and the South End.",
+    "source_url": "https://abacusbuilders.com/residential-construction-beacon-hill-ma/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Waldron Contracting Services",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "general restoration",
+      "masonry",
+      "roofing"
+    ],
+    "website": "https://www.waldroncontractingservices.com/",
+    "phone": "781 963 4300",
+    "description": "Boston general contractor, established 2001, with a historical restoration division covering copper work, brownstone and brick repointing, and slate roofing.",
+    "source_url": "https://www.waldroncontractingservices.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Charlie Allen Renovations",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "general restoration"
+    ],
+    "website": "https://www.charlie-allen.com/",
+    "phone": "617.661.7411",
+    "description": "Cambridge-based renovation firm that has transformed and restored homes across Greater Boston while blending modern amenities with historic charm, and reports 15 preservation awards.",
+    "source_url": "https://www.charlie-allen.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Landmark Services",
+    "city": "Boston",
+    "state": "MA",
+    "specialties": [
+      "general restoration"
+    ],
+    "website": "https://www.landmarkservices.com/",
+    "phone": "508.533.8393",
+    "description": "Medway, MA builder serving Greater Boston that specializes in historic house restorations and additions.",
+    "source_url": "https://www.landmarkservices.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "George Draguns Historic Preservation Carpentry",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "windows",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.georgedraguns.com/",
+    "phone": "215-534-5737",
+    "description": "Philadelphia wood window restoration specialist who repairs historic double-hung sash, doors and storm panels using matching wood species.",
+    "source_url": "https://www.georgedraguns.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Iconic Windows",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "windows"
+    ],
+    "website": "https://www.iconicwindows.com/",
+    "phone": "610-546-7644",
+    "description": "Chadds Ford, PA company that has restored historic windows across Greater Philadelphia for over a decade and builds wood storm windows.",
+    "source_url": "https://www.iconicwindows.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Window Repairs & Restoration, LLC",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "windows",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.windowrepairsandrestoration.com/",
+    "phone": "856-349-2378",
+    "description": "Gloucester City, NJ subcontractor, licensed in Philadelphia, that restores wood and steel windows and doors and has worked on Independence Hall.",
+    "source_url": "https://www.windowrepairsandrestoration.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "WMG Restoration",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "windows",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.wmgrestoration.com/",
+    "phone": "609-202-4418",
+    "description": "Preservation carpentry business that restores historic wood windows and doors and replicates millwork using traditional joinery.",
+    "source_url": "https://www.wmgrestoration.com/services",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Sky & Ceiling Philadelphia",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "carpentry/millwork",
+      "windows"
+    ],
+    "website": "https://phlsky.net/",
+    "phone": "215-960-6044",
+    "description": "Philadelphia shop specializing in historic millwork, door restoration and building and restoring old wood windows and storm windows.",
+    "source_url": "https://phlsky.net/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Fiorella Woodworking",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "carpentry/millwork",
+      "windows"
+    ],
+    "website": "https://hermanststudios.com/fiorella-woodworking",
+    "description": "Germantown woodworking studio that restores and recreates historic molding, window frames and doors.",
+    "source_url": "https://hermanststudios.com/fiorella-woodworking",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Perdue Woodworking and Home Renovations",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "carpentry/millwork"
+    ],
+    "website": "https://perduewoodworking.com/",
+    "description": "Philadelphia woodworking and renovation practice doing historic carpentry and restoration of porches, posts, railings and decorative woodwork.",
+    "source_url": "https://perduewoodworking.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Sustain Preservation LLC",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "windows",
+      "carpentry/millwork",
+      "masonry",
+      "plaster"
+    ],
+    "website": "https://sustainpreservation.com/",
+    "description": "Preservation firm serving Philadelphia that mills traditional wood windows and doors and does historic woodwork, lime-mortar masonry and plaster repair.",
+    "source_url": "https://sustainpreservation.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "DeMarco General Plastering",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "plaster"
+    ],
+    "website": "https://demarcoplastering.com/",
+    "phone": "609-458-5152",
+    "description": "Third-generation plastering contractor serving Philadelphia since 1985, doing conventional and ornamental plaster and restorative plaster work.",
+    "source_url": "https://demarcoplastering.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Gallen Plastering & Stucco, Inc.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "plaster"
+    ],
+    "website": "https://gallen-web.com/",
+    "phone": "215-654-0313",
+    "description": "Ambler, PA plasterer who restores interior plaster walls and ceilings in homes and historic buildings using traditional wood lath and plaster coats.",
+    "source_url": "https://gallen-web.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Leveled Up Masonry",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "masonry"
+    ],
+    "website": "https://leveledupmasonry.com/",
+    "phone": "(267) 281-0517",
+    "description": "Licensed Philadelphia masonry contractor doing brick pointing, stone restoration and brownstone repair on century-old rowhomes.",
+    "source_url": "https://leveledupmasonry.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "APS Masonry Contracting",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "masonry",
+      "general restoration"
+    ],
+    "website": "https://www.apsmasonrycontracting.com/",
+    "phone": "(215) 559-4582",
+    "description": "Delaware Valley masonry contractor, based in Huntingdon Valley, PA, that restores historic Philadelphia buildings with lime-based mortar and does historical home renovations.",
+    "source_url": "https://www.apsmasonrycontracting.com/services/contractor/restoring-masonry-in-historic-buildings-in-philadelphia",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Natalini and Sons",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "masonry"
+    ],
+    "website": "https://nataliniandsons.com/",
+    "phone": "610.246.2689",
+    "description": "Family-owned masonry contractor since 1974 that specializes in historic rowhome and brownstone masonry and repointing in Philadelphia.",
+    "source_url": "https://nataliniandsons.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Kaller Roofing",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "roofing",
+      "carpentry/millwork",
+      "masonry"
+    ],
+    "website": "https://kallerroofing.com/",
+    "phone": "610.828.9933",
+    "description": "Family roofing business since 1939, based in Conshohocken, PA, that restores slate, tile and metal roofs and does carpentry and masonry on historic buildings.",
+    "source_url": "https://kallerroofing.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Michael D'Onofrio Historical Restoration",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "roofing",
+      "masonry",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.mdonofrio.com/",
+    "phone": "610-446-2844",
+    "description": "Family-owned preservation contractor in Bryn Mawr, PA, that restores traditional slate, copper and cedar roofs and does masonry conservation and finish carpentry.",
+    "source_url": "https://www.mdonofrio.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "W.H. Laird Roofing",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://www.whlairdroofing.com/",
+    "phone": "610-622-3719",
+    "description": "Family-owned roofer since 1979 specializing in slate, tile and copper roofs on historic and residential properties in the Philadelphia suburbs.",
+    "source_url": "https://www.whlairdroofing.com/what-we-do",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Preservation & Decorative Arts LLC",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "paint",
+      "plaster"
+    ],
+    "website": "https://www.preservationanddecorativearts.com/",
+    "description": "Philadelphia studio that conserves and restores historic murals, decorative paint, woodwork and plasterwork and applies traditional faux finishes and gilding.",
+    "source_url": "https://www.preservationanddecorativearts.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "MatrixGC",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "general restoration",
+      "masonry",
+      "plaster",
+      "carpentry/millwork"
+    ],
+    "website": "https://matrixgc.com/",
+    "phone": "(215) 501-7566",
+    "description": "Philadelphia licensed contractor that restores rowhomes, twins and Victorians, repairing original brick, plaster, trim and wood windows.",
+    "source_url": "https://matrixgc.com/restoration-in-philadelphia/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Dennis F. Meyer Inc.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "general restoration",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.dfmeyerinc.com/",
+    "phone": "215-793-0250",
+    "description": "Glenside, PA construction firm with its own millshop and multiple preservation awards for historic and luxury home restoration.",
+    "source_url": "https://www.dfmeyerinc.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Hanson Fine Building & Preservation",
+    "city": "Philadelphia",
+    "state": "PA",
+    "specialties": [
+      "general restoration"
+    ],
+    "website": "https://www.hansonfinebuilding.com/",
+    "phone": "215-483-8338",
+    "description": "Germantown, Philadelphia builder working where historic preservation meets energy-efficient construction, with preservation projects on landmark buildings.",
+    "source_url": "https://www.hansonfinebuilding.com/profile/about/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Pittsburgh Window Restoration",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "windows"
+    ],
+    "website": "https://www.alleghenydesigners.com/",
+    "phone": "412-540-6889",
+    "description": "Pittsburgh specialist that restores old-growth wood windows, including re-roping or re-chaining sash, replacing hardware and adding metal weatherstripping.",
+    "source_url": "https://www.alleghenydesigners.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Nick Randall Carpentry",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "windows",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.nickrandallcarpenter.com/",
+    "phone": "(330) 845-2578",
+    "description": "Fourth-generation Pittsburgh carpenter specializing in restoring vintage windows, doors, trim and moldings.",
+    "source_url": "https://www.nickrandallcarpenter.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Allied Millwork of Pittsburgh",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "windows",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.alliedmillwork.com/",
+    "phone": "412-471-9229",
+    "description": "Family-owned Lawrenceville sash and door shop since 1950 that handcrafts architectural and historic wood doors and windows.",
+    "source_url": "https://www.alliedmillwork.com/pittsburgh-millwork.html",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Mike Merola & Sons Plastering",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "plaster"
+    ],
+    "website": "https://mikemerolaplastering.com/",
+    "phone": "(412) 583-7294",
+    "description": "Fifth-generation Pittsburgh plasterer that restores original lath-and-plaster walls, ceilings, cornices and ornamental details.",
+    "source_url": "https://mikemerolaplastering.com/plaster-restoration/pittsburgh/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Bill Merola Plastering",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "plaster"
+    ],
+    "website": "https://merolaplastering.com/",
+    "phone": "(412) 670-4960",
+    "description": "Pittsburgh plastering contractor serving the area since 1920, offering plaster repair and ornamental moldings and medallions, new or restored.",
+    "source_url": "https://merolaplastering.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Iron City Drywall & Plaster",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "plaster"
+    ],
+    "website": "https://www.ironcitydrywall.com/",
+    "phone": "(412) 610-2762",
+    "description": "Coraopolis, PA plaster and drywall company that repairs cracked or sagging plaster in Pittsburgh's older homes instead of replacing it.",
+    "source_url": "https://www.ironcitydrywall.com/plaster-repair-pittsburgh",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Graciano Corporation",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "masonry"
+    ],
+    "website": "https://graciano.com/",
+    "phone": "412-963-8400",
+    "description": "Long-established Pittsburgh masonry restoration firm with a residential division for brick repair, brick pointing and chimney repair on homes.",
+    "source_url": "https://graciano.com/service/residential-division/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Mariani & Richards, Inc.",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "masonry"
+    ],
+    "website": "https://www.mariani-richards.com/",
+    "phone": "412-884-3737",
+    "description": "Pittsburgh masonry and restoration contractor doing tuck-pointing, brick and stone replacement and waterproofing for homes and commercial buildings.",
+    "source_url": "https://www.mariani-richards.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Roberts National LLC",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://www.robertsroofingpgh.com/",
+    "phone": "412-353-7663",
+    "description": "Pittsburgh slate, tile and flat roof contractor since 1948 that keeps new and reclaimed slate to match and preserve older slate roofs.",
+    "source_url": "https://www.robertsroofingpgh.com/service/slate-roofs/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Kindred Copper and Contracting",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://www.kindredcopper.com/",
+    "phone": "(412) 520-4744",
+    "description": "Pittsburgh specialist in custom copper fabrication, box gutters and slate roof maintenance, repair and installation.",
+    "source_url": "https://www.kindredcopper.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Holzer Jesko Quality Exteriors",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://www.holzerjesko.com/",
+    "phone": "(412) 387-7785",
+    "description": "Pittsburgh exterior contractor with over 50 years of experience in slate roof repair and preservation, box gutters and copper sheet metal.",
+    "source_url": "https://www.holzerjesko.com/slate-roof-repair",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Welte Roofing",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://www.welteroofing.com/",
+    "phone": "(412) 341-9400",
+    "description": "Pittsburgh slate and tile roofing specialist that also builds and lines copper box gutters and does custom metal work.",
+    "source_url": "https://www.welteroofing.com/service/box-gutters/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Jenkins Slate Masters",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://www.jenkinsslatemasters.com/",
+    "phone": "(814) 786-7496",
+    "description": "Grove City, PA family firm working only in slate and copper since 1968, serving the Pittsburgh region.",
+    "source_url": "https://www.jenkinsslatemasters.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Noonan Heritage Craftworks",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "roofing",
+      "carpentry/millwork",
+      "masonry"
+    ],
+    "website": "https://noonancraftworks.com/",
+    "description": "East End Pittsburgh craftsperson restoring historic home exteriors with copper work, box gutters, slate and tile roofing, porch carpentry and lime-mortar masonry.",
+    "source_url": "https://noonancraftworks.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Fagan Painting LLC",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "paint"
+    ],
+    "website": "https://faganpainting.com/",
+    "phone": "(412) 680-0102",
+    "description": "Pittsburgh painting company offering lead-safe restoration painting for older homes and historic buildings.",
+    "source_url": "https://faganpainting.com/restoration-painting/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Markantone Painting",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "paint",
+      "plaster"
+    ],
+    "website": "https://www.pittsburghpainting.net/",
+    "phone": "412-825-8001",
+    "description": "Verona, PA painting company that does historical restoration painting, including original-era paint colors, plus plaster repair.",
+    "source_url": "https://www.pittsburghpainting.net/painting-contractor/pittsburgh-historical-restoration",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Shadyside Restorations",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "general restoration",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.shadysiderestorations.com/",
+    "phone": "412-901-0036",
+    "description": "Pittsburgh firm specializing in complete restoration of older homes, from foundation to roof, including cabinetry and staircases.",
+    "source_url": "https://www.shadysiderestorations.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Horace Trumbauer",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "specialties": [
+      "general restoration"
+    ],
+    "website": "https://horacetrumbauer.com/",
+    "phone": "724-481-1411",
+    "description": "Butler, PA historic home restoration contractor serving the Pittsburgh area for over a century.",
+    "source_url": "https://horacetrumbauer.com/services/historic-home-restoration/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Northwood Sash & Joinery LLC",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "windows",
+      "carpentry/millwork"
+    ],
+    "website": "https://northwoodsashandjoinery.com/",
+    "phone": "716-308-6821",
+    "description": "Buffalo woodshop that makes custom traditional wood windows, sash, storm windows, doors and millwork for historic homes.",
+    "source_url": "https://northwoodsashandjoinery.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Talis Historic Restoration",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "windows",
+      "carpentry/millwork"
+    ],
+    "website": "https://talishistoricrestorations.com/",
+    "phone": "585-318-4787",
+    "description": "Medina, NY restoration firm that restores and replicates historic wood windows, doors and millwork for homes across Western New York, including Buffalo.",
+    "source_url": "https://talishistoricrestorations.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Buffalo Plastering",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "plaster"
+    ],
+    "website": "https://www.buffaloplastering.com/",
+    "phone": "716-885-9020",
+    "description": "Buffalo firm restoring historic plaster and stucco since 1989, including natural hydraulic lime plaster and lath restoration.",
+    "source_url": "https://www.buffaloplastering.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Alta Plaster",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "plaster"
+    ],
+    "website": "https://altaplaster.com/",
+    "phone": "(716) 416-2985",
+    "description": "Buffalo plaster company that restores damaged plaster moldings, decorative ceilings, medallions and cornices in historic homes.",
+    "source_url": "https://altaplaster.com/restoration",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Swiatek Studios",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "plaster",
+      "paint",
+      "carpentry/millwork",
+      "other"
+    ],
+    "website": "https://swiatekstudios.com/",
+    "phone": "716-597-6683",
+    "description": "Clarence, NY historic building restoration studio, working since 1967, offering ornamental plaster, decorative painting and gilding, carpentry and stained glass repair.",
+    "source_url": "https://swiatekstudios.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Morris Masonry Restoration, LLC",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "masonry"
+    ],
+    "website": "https://www.morrismasonryllc.com/",
+    "phone": "(716) 894-0102",
+    "description": "Buffalo masonry restoration company specializing in historic restoration and repair that blends with a building's original design.",
+    "source_url": "https://www.morrismasonryllc.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "R.E. Kelley",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "masonry"
+    ],
+    "website": "https://www.rekelley.com/",
+    "phone": "(716) 684-3550",
+    "description": "Western New York masonry contractor doing historic masonry restoration, repointing and tuckpointing, and brick and stone repair.",
+    "source_url": "https://www.rekelley.com/service/masonry-repair-restoration/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Copper & Slate Inc.",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://www.copperslate.com/",
+    "phone": "(716) 893-0402",
+    "description": "Buffalo sheet metal company using traditional practices for slate, clay tile, copper and metal roofs, gutters and flashings, with historical preservation work.",
+    "source_url": "https://www.copperslate.com/index.html",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "G.D. Fuller Roofing, Inc.",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "roofing"
+    ],
+    "website": "https://www.gdfullerroofing.com/",
+    "phone": "716-498-2422",
+    "description": "Third-generation roofing specialist since 1969 restoring historic slate, cedar and terra cotta roofs on older homes in Buffalo and Western New York.",
+    "source_url": "https://www.gdfullerroofing.com/services/historic-restoration",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "McHugh Painting Co. Inc.",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "roofing",
+      "paint",
+      "masonry",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.mchughpaintingco.com/",
+    "phone": "716-427-6744",
+    "description": "Clarence, NY contractor handling copper and slate roof repair, church restoration, painting, carpentry and brick repair in the Buffalo area.",
+    "source_url": "https://www.mchughpaintingco.com/copper-and-slate-repair",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "McCarthy i.e.",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "paint",
+      "general restoration"
+    ],
+    "website": "https://mccarthyie.com/",
+    "phone": "(716) 480-7808",
+    "description": "Family-owned, referral-based painting and restoration company in Snyder, NY, specializing in restoring Buffalo's old homes.",
+    "source_url": "https://mccarthyie.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Northeast Pro Services",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "paint",
+      "carpentry/millwork",
+      "plaster"
+    ],
+    "website": "https://www.northeastproservices.com/",
+    "phone": "(888) 207-2468",
+    "description": "Buffalo contractor doing historical restoration painting, traditional plaster repair and trim and millwork repair for the city's historic homes.",
+    "source_url": "https://www.northeastproservices.com/services/carpentry-plaster",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Braendel Painting & Remodeling",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "general restoration",
+      "paint",
+      "masonry",
+      "carpentry/millwork"
+    ],
+    "website": "https://www.braendelbuffalo.com/",
+    "phone": "(716) 845-5544",
+    "description": "Tonawanda, NY painting and remodeling company with a historical renovation service covering brickwork, carpentry, reglazing and painting for historic homes.",
+    "source_url": "https://www.braendelbuffalo.com/historical-renovations",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Rust Belt Design-Build",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "general restoration",
+      "carpentry/millwork",
+      "plaster"
+    ],
+    "website": "https://www.rbrconstruction.net/",
+    "phone": "716.783.0733",
+    "description": "Buffalo design-build firm that renovates historic homes in areas like Elmwood Village and Parkside, with in-house millwork, trim replication and plaster repair.",
+    "source_url": "https://www.rbrconstruction.net/historic-home-renovations-buffalo-ny",
+    "verified_date": "2026-12-07",
+    "featured": false
+  },
+  {
+    "name": "Pro Built by Brian Pierrot",
+    "city": "Buffalo",
+    "state": "NY",
+    "specialties": [
+      "general restoration",
+      "carpentry/millwork"
+    ],
+    "website": "https://probuiltcustom.com/",
+    "phone": "716-712-7537",
+    "description": "Remodeling and custom woodworking company specializing in old historic homes since 1996 in Orchard Park, Buffalo and Hamburg, NY.",
+    "source_url": "https://probuiltcustom.com/",
+    "verified_date": "2026-12-07",
+    "featured": false
+  }
+]

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4efe6">
+  <!-- site-meta -->
+  <title>For contractors — Craft &amp; Cornice</title>
+  <meta name="description" content="Add a free listing, or become a Featured contractor for $39/month. Featured listings are shown first in their city.">
+  <link rel="canonical" href="https://craftandcornice.com/contractors.html">
+  <meta property="og:site_name" content="Craft &amp; Cornice">
+  <meta property="og:title" content="For contractors — Craft &amp; Cornice">
+  <meta property="og:description" content="Add a free listing, or become a Featured contractor for $39/month. Featured listings are shown first in their city.">
+  <meta property="og:image" content="https://craftandcornice.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Craft &amp; Cornice, historic home restoration contractors">
+  <meta property="og:url" content="https://craftandcornice.com/contractors.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="For contractors — Craft &amp; Cornice">
+  <meta name="twitter:description" content="Add a free listing, or become a Featured contractor for $39/month. Featured listings are shown first in their city.">
+  <meta name="twitter:image" content="https://craftandcornice.com/assets/og-image.png">
+  <!-- /site-meta -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="preload" href="assets/fonts/fraunces-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contractors">
+  <a class="skip" href="#listing-form">Skip to the form</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+          <path d="M4 14.5 16 4.5 28 14.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M7.5 13.2V27h17V13.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M13.5 27v-6.5h5V27" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        </svg>
+        <span data-site-name>Craft &amp; Cornice</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Directory</a>
+        <a href="contractors.html" aria-current="page">For contractors</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap narrow">
+        <p class="eyebrow">For contractors</p>
+        <h1>List your restoration business</h1>
+        <p class="lede">Homeowners browse this directory free. A basic listing costs nothing. A Featured spot is <span data-site-price>$39/month</span> and is shown first in your city.</p>
+      </div>
+    </section>
+
+    <section class="wrap" aria-label="Listing options">
+      <div class="plans">
+        <article class="plan">
+          <h2>Free listing</h2>
+          <ul>
+            <li>Your business name, city, and specialties</li>
+            <li>A short description, phone number, and website</li>
+            <li>Shown with the other contractors in your city</li>
+          </ul>
+        </article>
+        <article class="plan plan-featured">
+          <h2>Featured</h2>
+          <p class="price"><span data-site-price>$39/month</span></p>
+          <ul>
+            <li>Shown first among listings in your city</li>
+            <li>A Featured badge on a larger card</li>
+            <li>Room for a photo and your description</li>
+          </ul>
+          <a class="button" id="get-featured" href="#">Get Featured</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap narrow section-intro" id="listing-form">
+      <h2>Add or fix your free listing</h2>
+      <p>Ask for a new listing, a correction, or a removal. To remove a listing, the business name and city are enough. Say what appears on your public website.</p>
+      <form id="listing-request" class="form-card" action="https://formsubmit.co/restorationpros.help@gmail.com" method="POST" accept-charset="UTF-8">
+        <div class="sr-only" aria-hidden="true">
+          <label for="honey">Leave this blank</label>
+          <input id="honey" type="text" name="_honey" tabindex="-1" autocomplete="off" value="">
+        </div>
+        <input type="hidden" name="_subject" id="form-subject" value="Listing request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" id="form-next" value="thanks.html">
+
+        <div class="field">
+          <label for="business-name">Business name <span class="req">(required)</span></label>
+          <input id="business-name" name="business_name" type="text" required maxlength="120" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="business-city">City <span class="req">(required)</span></label>
+          <input id="business-city" name="city" type="text" required maxlength="80" autocomplete="address-level2">
+        </div>
+        <div class="field">
+          <label for="business-website">Website</label>
+          <input id="business-website" name="website" type="url" maxlength="300" placeholder="https://example.com" inputmode="url" autocomplete="url">
+        </div>
+        <div class="field">
+          <label for="business-phone">Phone</label>
+          <input id="business-phone" name="phone" type="tel" maxlength="40" autocomplete="tel">
+        </div>
+        <fieldset>
+          <legend>Specialties</legend>
+          <div class="checks">
+            <label class="check"><input type="checkbox" name="specialties" value="windows"> Windows</label>
+            <label class="check"><input type="checkbox" name="specialties" value="plaster"> Plaster</label>
+            <label class="check"><input type="checkbox" name="specialties" value="masonry"> Masonry</label>
+            <label class="check"><input type="checkbox" name="specialties" value="roofing"> Roofing</label>
+            <label class="check"><input type="checkbox" name="specialties" value="carpentry/millwork"> Carpentry / millwork</label>
+            <label class="check"><input type="checkbox" name="specialties" value="paint"> Paint</label>
+            <label class="check"><input type="checkbox" name="specialties" value="general restoration"> General restoration</label>
+            <label class="check"><input type="checkbox" name="specialties" value="other"> Other</label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="message">Message <span class="req">(required)</span></label>
+          <textarea id="message" name="message" required maxlength="5000" placeholder="Add a listing, correct a detail, or ask for a removal."></textarea>
+        </div>
+        <button class="button" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-name"><span data-site-name>Craft &amp; Cornice</span></p>
+      <p>Listings are gathered from businesses’ public websites. <a href="contractors.html#listing-form">Contractors can request changes or removal</a>.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/contractors.js"></script>
+  <!--
+    GoatCounter analytics (optional, off until you uncomment the script).
+    1. Create a site at https://www.goatcounter.com/ and copy your site code.
+    2. Replace YOURCODE in the script below.
+    3. Remove the comment markers around the script tag only.
+    4. Delete this whole comment if you do not want a visitor count.
+  <script data-goatcounter="https://YOURCODE.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+  -->
+</body>
+</html>
