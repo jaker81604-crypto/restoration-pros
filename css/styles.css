@@ -400,6 +400,33 @@ textarea::placeholder {
   padding: 1rem 1rem 1.15rem;
 }
 
+.card.spot {
+  background: var(--featured-bg);
+  border-color: var(--featured-line);
+}
+
+.spot-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.spot-note {
+  margin: 0.45rem 0 0;
+  max-width: 40rem;
+}
+
+.spot-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 0.2rem;
+  font-weight: 600;
+}
+
 .badges {
   display: flex;
   flex-wrap: wrap;
@@ -712,8 +739,12 @@ fieldset legend {
     gap: 1rem;
   }
 
-  .card.featured {
+  .card.featured,
+  .card.spot {
     grid-column: 1 / -1;
+  }
+
+  .card.featured {
     flex-direction: row;
     align-items: stretch;
   }

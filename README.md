@@ -4,7 +4,7 @@ A static directory of historic home restoration contractors in the United States
 
 There is no build step. GitHub Pages serves these files from the repository root.
 
-The sample cards in `data/listings.json` are fictional. They are marked `"example": true` so the layout can be checked. Replace that file before relying on the directory.
+`data/listings.json` currently has verified listings for Boston, Philadelphia, Pittsburgh, and Buffalo. None of them are featured yet.
 
 ## Update listings
 
@@ -13,11 +13,11 @@ Edit `data/listings.json`. It is a JSON array (no comments, no trailing commas).
 | Field | Required | Notes |
 | --- | --- | --- |
 | `name` | yes | Business name |
-| `city` | yes | City name. A shareable page is `index.html?city=boston` (lowercase, hyphenated). |
+| `city` | yes | Market the business serves, not always the town where the shop is based. A shareable page is `index.html?city=boston` (lowercase, hyphenated). The seed cities are `boston`, `philadelphia`, `pittsburgh`, and `buffalo`. |
 | `state` | no | Shown next to the city, for example `MA` |
 | `specialties` | no | Array of: `windows`, `plaster`, `masonry`, `roofing`, `carpentry/millwork`, `paint`, `general restoration`, `other` |
 | `website` | no | `https://` link |
-| `phone` | no | Shown as a tap-to-call link |
+| `phone` | no | Shown as a tap-to-call link. Leave it out when the business site has no number. |
 | `description` | no | Short on a basic card. Featured cards show the full text. |
 | `source_url` | no | Where the listing was gathered. Not shown on the card. |
 | `verified_date` | no | `YYYY-MM-DD`. Shown as “Reviewed …”. |
@@ -26,7 +26,7 @@ Edit `data/listings.json`. It is a JSON array (no comments, no trailing commas).
 | `photo` | no | `https://` image URL. Used on featured cards. Without it, the card shows a monogram. |
 | `example` | no | `true` marks a fake sample. Those cards show an Example badge. |
 
-Featured listings sort first, then by city and name. Put real listings in this file and delete the sample objects. If every listing is still an example, the directory shows a note that they are not real businesses.
+Featured listings sort first, then by city and name. The seed listings all have `"featured": false`. When a city has no featured listing, the page shows a card that featured spots are available, linking to the contractors page. Set `"example": true` only for a fake card used to check layout. Those cards show an Example badge, and if every listing is an example the page says they are not real businesses.
 
 Preview locally with a small web server. Opening the HTML file directly will not load the JSON.
 

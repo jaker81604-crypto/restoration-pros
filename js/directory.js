@@ -281,7 +281,7 @@
     var cityLink = document.createElement("a");
     cityLink.href = "index.html?city=" + encodeURIComponent(citySlug(listing.city));
     var place = listing.state ? listing.city + ", " + listing.state : listing.city;
-    cityLink.textContent = place;
+    cityLink.textContent = "Serves " + place;
     where.append(cityLink);
     body.append(where);
 
@@ -341,6 +341,37 @@
     return card;
   }
 
+  function renderSpot(city) {
+    var card = el("article", "card spot");
+    var body = el("div", "card-body");
+    var badges = el("div", "badges");
+    var badge = el("span", "badge badge-featured");
+    badge.textContent = "Featured";
+    badges.append(badge);
+    body.append(badges);
+
+    var title = el("p", "spot-title");
+    title.textContent = city
+      ? "Featured spots available for " + city.name + " contractors"
+      : "Featured spots available for contractors";
+    body.append(title);
+
+    var note = el("p", "spot-note");
+    note.textContent = city
+      ? "A Featured listing is shown first in " + city.name + ", on a larger card."
+      : "A Featured listing is shown first in its city, on a larger card.";
+    body.append(note);
+
+    var link = document.createElement("a");
+    link.className = "spot-link";
+    link.href = "contractors.html";
+    link.textContent = "For contractors";
+    body.append(link);
+
+    card.append(body);
+    return card;
+  }
+
   function render() {
     var city = selectedCity();
     var filtersOn = Boolean(qInput.value.trim() || citySelect.value || specialtySelect.value);
@@ -365,6 +396,7 @@
       : "Showing " + shown.length + " " + noun;
 
     var fragment = document.createDocumentFragment();
+    if (!shown.some(isFeatured)) fragment.append(renderSpot(city));
     shown.forEach(function (listing) {
       fragment.append(renderCard(listing));
     });

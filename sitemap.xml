@@ -6,4 +6,16 @@
   <url>
     <loc>https://example.com/contractors.html</loc>
   </url>
+  <url>
+    <loc>https://example.com/?city=boston</loc>
+  </url>
+  <url>
+    <loc>https://example.com/?city=philadelphia</loc>
+  </url>
+  <url>
+    <loc>https://example.com/?city=pittsburgh</loc>
+  </url>
+  <url>
+    <loc>https://example.com/?city=buffalo</loc>
+  </url>
 </urlset>

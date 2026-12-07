@@ -217,8 +217,17 @@ def rewrite_html(config: dict[str, str]) -> None:
         print(f"updated {page['file']}")
 
 
+# Shareable city views. Slugs match js/directory.js citySlug() for these markets.
+CITY_SITEMAP_PATHS = [
+    "/?city=boston",
+    "/?city=philadelphia",
+    "/?city=pittsburgh",
+    "/?city=buffalo",
+]
+
+
 def write_sitemap(origin: str) -> None:
-    urls = ["/", "/contractors.html"]
+    urls = ["/", "/contractors.html", *CITY_SITEMAP_PATHS]
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
