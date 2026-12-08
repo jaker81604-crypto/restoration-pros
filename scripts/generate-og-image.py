@@ -16,8 +16,8 @@ Usage (from the repository root, or from anywhere):
 
   python3 scripts/generate-og-image.py
 
-Requires Pillow (pip install pillow). The script looks for a serif and a
-sans font on Linux, macOS, and Windows, and uses the first one it finds.
+Requires Pillow (pip install pillow) and CairoSVG (pip install cairosvg).
+The script looks for a sans font on Linux, macOS, and Windows for the domain line.
 Change SITE_DOMAIN in js/config.js to change the domain line on the image.
 """
 
@@ -31,6 +31,13 @@ try:
     from PIL import Image, ImageDraw, ImageFont
 except ImportError:
     sys.exit("Pillow is required. Install it with: python3 -m pip install pillow")
+
+try:
+    import cairosvg
+except ImportError:
+    sys.exit("CairoSVG is required to draw the logo. Install it with: python3 -m pip install cairosvg")
+
+from io import BytesIO
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "js" / "config.js"
@@ -296,58 +303,45 @@ def draw_house(draw: ImageDraw.ImageDraw, ox: int, oy: int, color: str) -> None:
         draw.line([(ox + win_x, mid_y), (ox + win_x + 36, mid_y)], fill=color, width=3)
 
 
+def svg_png(path: Path, width: int | None = None, height: int | None = None) -> Image.Image:
+    png = cairosvg.svg2png(url=str(path), output_width=width, output_height=height)
+    return Image.open(BytesIO(png)).convert("RGBA")
+
+
 def render_og(config: dict[str, str], serif_bold: str, serif_italic: str, sans: str) -> None:
     image = Image.new("RGB", (1200, 630), BG)
     draw = ImageDraw.Draw(image)
-    draw.rectangle([0, 0, 17, 629], fill=BRICK)
-
-    name = config["SITE_NAME"]
+    logo = svg_png(ROOT / "assets" / "logo.svg", width=980)
     domain = config["SITE_DOMAIN"]
-    max_text = 760
-    title_font = fit_font(serif_bold, name, 92, max_text)
-    italic_font = load_font(serif_italic, 34)
-    sans_font = load_font(sans, 22)
     domain_font = load_font(sans, 28)
-    tagline = "Serious trades for old houses"
-
-    title_h = title_font.getbbox(name)[3] - title_font.getbbox(name)[1]
-    tag_h = italic_font.getbbox(tagline)[3] - italic_font.getbbox(tagline)[1]
+    domain_w = domain_font.getlength(domain)
     domain_h = domain_font.getbbox(domain)[3] - domain_font.getbbox(domain)[1]
-    eyebrow_h = sans_font.getbbox("H")[3] - sans_font.getbbox("H")[1]
-    block_h = eyebrow_h + 28 + title_h + 22 + 4 + 26 + tag_h + 36 + domain_h
-    y = max(72, (630 - block_h) // 2)
-    x = 88
-
-    draw_tracked(draw, (x, y), "HISTORIC HOME RESTORATION", sans_font, BRASS, 3)
-    y += eyebrow_h + 28
-    draw.text((x, y), name, font=title_font, fill=INK)
-    y += title_h + 22
-    draw.rectangle([x, y, x + 132, y + 4], fill=BRICK)
-    y += 4 + 26
-    draw.text((x, y), tagline, font=italic_font, fill=MUTED)
-    y += tag_h + 36
-    draw.text((x, y), domain, font=domain_font, fill=BRICK)
-
-    draw_house(draw, 880, 150, BRICK)
+    gap = 36
+    block_h = logo.height + gap + domain_h
+    top = max(48, (630 - block_h) // 2)
+    image.paste(logo, ((1200 - logo.width) // 2, top), logo)
+    draw.text(
+        ((1200 - domain_w) / 2, top + logo.height + gap),
+        domain,
+        font=domain_font,
+        fill=BRICK,
+    )
     draw.rectangle([1, 1, 1198, 628], outline=LINE)
 
     out = ROOT / "assets" / "og-image.png"
     image.save(out, "PNG", optimize=True)
-    print(f"wrote {out.relative_to(ROOT)} ({image.size[0]}x{image.size[1]}) using {title_font.size}px title")
+    print(f"wrote {out.relative_to(ROOT)} ({image.size[0]}x{image.size[1]})")
 
 
 def render_favicon() -> None:
-    big = Image.new("RGB", (256, 256), BG)
-    draw = ImageDraw.Draw(big)
-    brick = BRICK
-    draw.polygon([(28, 118), (128, 28), (228, 118)], outline=brick)
-    draw.line([(28, 118), (128, 28), (228, 118)], fill=brick, width=14, joint="curve")
-    draw.line([(52, 108), (52, 220), (204, 220), (204, 108)], fill=brick, width=14, joint="curve")
-    draw.rectangle([108, 148, 148, 220], outline=brick, width=12)
-    icon = big.resize((32, 32), Image.Resampling.LANCZOS)
+    icon = svg_png(ROOT / "assets" / "favicon.svg", width=32, height=32)
     out = ROOT / "assets" / "favicon-32.png"
-    icon.save(out, "PNG", optimize=True)
+    icon.convert("RGB").save(out, "PNG", optimize=True)
     print(f"wrote {out.relative_to(ROOT)}")
+    apple = svg_png(ROOT / "assets" / "favicon.svg", width=180, height=180)
+    apple_out = ROOT / "assets" / "apple-touch-icon.png"
+    apple.convert("RGB").save(apple_out, "PNG", optimize=True)
+    print(f"wrote {apple_out.relative_to(ROOT)}")
 
 
 def main() -> None:
