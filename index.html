@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f4efe6">
+  <meta name="theme-color" content="#0c0b0a">
+  <script>document.documentElement.classList.add("js")</script>
   <!-- site-meta -->
   <title>Craft &amp; Cornice — Historic home restoration contractors</title>
   <meta name="description" content="Find historic home restoration contractors in the United States. Search by city and specialty. Free for homeowners.">
@@ -25,7 +26,8 @@
   <!-- /site-meta -->
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="preload" href="assets/fonts/fraunces-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/syne-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/photos/hero.jpg" as="image">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-page="home">
@@ -49,10 +51,13 @@
 
   <main>
     <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">Historic homes</p>
-        <h1 id="hero-heading">Restoration contractors for old houses</h1>
-        <p class="lede" id="hero-lede">Browse free by city and specialty. Listings come from each business’s public website.</p>
+      <div class="hero-media">
+        <img src="assets/photos/hero.jpg" alt="Stone and brick historic house reflected in still water" width="1200" height="800" fetchpriority="high">
+      </div>
+      <div class="wrap hero-copy">
+        <p class="eyebrow">Historic home trades</p>
+        <h1 id="hero-heading">Serious trades for old houses.</h1>
+        <p class="lede" id="hero-lede">Search shops that still repair sash, lime plaster, slate, and millwork. Free for homeowners. Every listing was checked on the business’s own website.</p>
         <form id="filters" class="filters" role="search" aria-label="Filter listings" autocomplete="off">
           <div class="field">
             <label for="q">Search</label>
@@ -85,8 +90,105 @@
       </div>
     </section>
 
-    <section class="wrap" id="listings" aria-labelledby="listings-heading">
-      <h2 id="listings-heading" class="sr-only">Listings</h2>
+    <section class="stats wrap reveal" aria-label="Directory size">
+      <div class="stat"><span class="stat-num" data-stat="pros">0</span><span>Vetted pros</span></div>
+      <div class="stat"><span class="stat-num" data-stat="cities">0</span><span>Cities</span></div>
+      <div class="stat"><span class="stat-num" data-stat="trades">0</span><span>Trades</span></div>
+    </section>
+
+    <section class="section wrap reveal">
+      <p class="kicker">How it works</p>
+      <h2>Three moves, then a phone call.</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-no">01</span>
+          <h3>Pick a city</h3>
+          <p>Boston, Philadelphia, Pittsburgh, or Buffalo. The city is the market a shop serves.</p>
+        </li>
+        <li>
+          <span class="step-no">02</span>
+          <h3>Choose a trade</h3>
+          <p>Windows, plaster, masonry, roofing, millwork, paint, or a full restoration crew.</p>
+        </li>
+        <li>
+          <span class="step-no">03</span>
+          <h3>Call the shop</h3>
+          <p>The number on the card is the one published on that business’s own site.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section wrap reveal" aria-labelledby="cities-heading">
+      <p class="kicker">Markets</p>
+      <h2 id="cities-heading">Browse by city</h2>
+      <div class="city-grid">
+        <a class="city-card" href="index.html?city=boston">
+          <img src="assets/photos/boston.jpg" alt="Weathered sash windows and a worn wooden door" width="720" height="900" loading="lazy" decoding="async">
+          <span class="city-card-text">
+            <span class="city-kicker">Massachusetts</span>
+            <span class="city-name">Boston</span>
+            <span class="city-count" data-city-count="boston"></span>
+          </span>
+        </a>
+        <a class="city-card" href="index.html?city=philadelphia">
+          <img src="assets/photos/philadelphia.jpg" alt="Older porch house with white trim and a brick chimney" width="720" height="900" loading="lazy" decoding="async">
+          <span class="city-card-text">
+            <span class="city-kicker">Pennsylvania</span>
+            <span class="city-name">Philadelphia</span>
+            <span class="city-count" data-city-count="philadelphia"></span>
+          </span>
+        </a>
+        <a class="city-card" href="index.html?city=pittsburgh">
+          <img src="assets/photos/pittsburgh.jpg" alt="Stone and brick historic house" width="720" height="900" loading="lazy" decoding="async">
+          <span class="city-card-text">
+            <span class="city-kicker">Pennsylvania</span>
+            <span class="city-name">Pittsburgh</span>
+            <span class="city-count" data-city-count="pittsburgh"></span>
+          </span>
+        </a>
+        <a class="city-card" href="index.html?city=buffalo">
+          <img src="assets/photos/buffalo.jpg" alt="Historic house with an arched window and decorative trim" width="720" height="900" loading="lazy" decoding="async">
+          <span class="city-card-text">
+            <span class="city-kicker">New York</span>
+            <span class="city-name">Buffalo</span>
+            <span class="city-count" data-city-count="buffalo"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section wrap reveal" aria-labelledby="trades-heading">
+      <p class="kicker">Craft</p>
+      <h2 id="trades-heading">Browse by trade</h2>
+      <div class="trade-row">
+        <button type="button" class="trade" data-trade="windows" aria-pressed="false">Windows</button>
+        <button type="button" class="trade" data-trade="plaster" aria-pressed="false">Plaster</button>
+        <button type="button" class="trade" data-trade="masonry" aria-pressed="false">Masonry</button>
+        <button type="button" class="trade" data-trade="roofing" aria-pressed="false">Roofing</button>
+        <button type="button" class="trade" data-trade="carpentry/millwork" aria-pressed="false">Carpentry / millwork</button>
+        <button type="button" class="trade" data-trade="paint" aria-pressed="false">Paint</button>
+        <button type="button" class="trade" data-trade="general restoration" aria-pressed="false">General restoration</button>
+        <button type="button" class="trade" data-trade="other" aria-pressed="false">Other</button>
+      </div>
+    </section>
+
+    <section class="section wrap reveal" aria-labelledby="spotlight-kicker">
+      <div class="section-head">
+        <h2 id="spotlight-kicker">In the directory</h2>
+        <p>A short row from the list. When a shop buys a Featured spot, that row is theirs.</p>
+      </div>
+      <div class="spotlight-track" id="spotlight-track"></div>
+    </section>
+
+    <section class="section wrap why reveal">
+      <p class="kicker">Why it matters</p>
+      <p class="pull">A new-build crew will not match an 1890 cornice.</p>
+      <p>Old houses fail in specific ways. The mortar has to be softer than the brick. The sash is worth repairing. The plaster is lime, not a bag of gypsum. These listings are shops whose own sites say they do that work.</p>
+    </section>
+
+    <section class="section wrap" id="listings" aria-labelledby="listings-heading">
+      <p class="kicker">The list</p>
+      <h2 id="listings-heading">Every vetted shop</h2>
       <noscript>
         <p class="notice">Turn on JavaScript to browse and search the listings.</p>
       </noscript>
@@ -94,12 +196,22 @@
       <p id="sample-note" class="notice" role="note" hidden>These cards are sample listings so the layout can be reviewed. They are not real businesses.</p>
       <div id="listing-grid" class="grid"></div>
     </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <p class="kicker">For contractors</p>
+        <h2>Get in front of people who already own the house.</h2>
+        <p>A Featured spot is <span data-site-price>$39/month</span>. It is shown first in your city, on a larger card.</p>
+        <a class="button" href="contractors.html">Get Featured</a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
       <p class="footer-name"><span data-site-name>Craft &amp; Cornice</span></p>
       <p>Listings are gathered from businesses’ public websites. <a href="contractors.html#listing-form">Contractors can request changes or removal</a>.</p>
+      <p class="credits">Photographs from Unsplash and Pexels, under their free licenses. They show historic houses, not the listed shops.</p>
     </div>
   </footer>
 

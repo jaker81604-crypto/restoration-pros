@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f4efe6">
+  <meta name="theme-color" content="#0c0b0a">
+  <script>document.documentElement.classList.add("js")</script>
   <!-- site-meta -->
   <title>For contractors — Craft &amp; Cornice</title>
   <meta name="description" content="Add a free listing, or become a Featured contractor for $39/month. Featured listings are shown first in their city.">
@@ -25,7 +26,7 @@
   <!-- /site-meta -->
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="preload" href="assets/fonts/fraunces-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/syne-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-page="contractors">
@@ -48,15 +49,13 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="wrap narrow">
-        <p class="eyebrow">For contractors</p>
-        <h1>List your restoration business</h1>
-        <p class="lede">Homeowners browse this directory free. A basic listing costs nothing. A Featured spot is <span data-site-price>$39/month</span> and is shown first in your city.</p>
-      </div>
+    <section class="section wrap">
+      <p class="eyebrow">For contractors</p>
+      <h1>Be the shop they call first.</h1>
+      <p class="lede">Homeowners browse free. A basic listing costs nothing. A Featured spot is <span data-site-price>$39/month</span> and is shown first in your city.</p>
     </section>
 
-    <section class="wrap" aria-label="Listing options">
+    <section class="wrap reveal" aria-label="Listing options">
       <div class="plans">
         <article class="plan">
           <h2>Free listing</h2>
@@ -79,7 +78,7 @@
       </div>
     </section>
 
-    <section class="wrap narrow section-intro" id="listing-form">
+    <section class="wrap narrow section-intro reveal" id="listing-form">
       <h2>Add or fix your free listing</h2>
       <p>Ask for a new listing, a correction, or a removal. To remove a listing, the business name and city are enough. Say what appears on your public website.</p>
       <form id="listing-request" class="form-card" action="https://formsubmit.co/restorationpros.help@gmail.com" method="POST" accept-charset="UTF-8">

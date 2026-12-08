@@ -60,12 +60,12 @@ SANS = [
     r"C:\Windows\Fonts\arial.ttf",
 ]
 
-BG = "#f4efe6"
-INK = "#2a241c"
-MUTED = "#5c5348"
-BRICK = "#7a342c"
-BRASS = "#6e5228"
-LINE = "#e0d4c3"
+BG = "#0c0b0a"
+INK = "#f6f1ea"
+MUTED = "#c8bdb2"
+BRICK = "#ff5c39"
+BRASS = "#ffb199"
+LINE = "#3a342e"
 
 PAGES = {
     "home": {
@@ -308,7 +308,7 @@ def render_og(config: dict[str, str], serif_bold: str, serif_italic: str, sans: 
     italic_font = load_font(serif_italic, 34)
     sans_font = load_font(sans, 22)
     domain_font = load_font(sans, 28)
-    tagline = "Contractors for old houses"
+    tagline = "Serious trades for old houses"
 
     title_h = title_font.getbbox(name)[3] - title_font.getbbox(name)[1]
     tag_h = italic_font.getbbox(tagline)[3] - italic_font.getbbox(tagline)[1]
