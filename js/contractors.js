@@ -1,18 +1,6 @@
 (function () {
   "use strict";
 
-  var featured = document.getElementById("get-featured");
-  if (featured) {
-    var href = typeof STRIPE_FEATURED_LINK === "string" && STRIPE_FEATURED_LINK
-      ? STRIPE_FEATURED_LINK
-      : "#";
-    featured.href = href;
-    if (/^https?:\/\//i.test(href)) {
-      featured.target = "_blank";
-      featured.rel = "noopener noreferrer";
-    }
-  }
-
   var form = document.getElementById("listing-request");
   if (!form) return;
 
