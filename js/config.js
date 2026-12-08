@@ -25,6 +25,9 @@ const SITE_DESCRIPTION =
 /** Stripe Payment Link (or other checkout URL) for the Featured plan. */
 const STRIPE_FEATURED_LINK = "#";
 
+/** Stripe Customer Portal. The manage-subscription link is hidden while this is '#'. */
+const STRIPE_PORTAL_LINK = "#";
+
 /** FormSubmit delivers the free-listing form to this address. */
 const CONTACT_EMAIL = "restorationpros.help@gmail.com";
 

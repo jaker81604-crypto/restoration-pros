@@ -14,7 +14,7 @@
     document.title = "For contractors — " + SITE_NAME;
   } else if (page === "thanks") {
     document.title = "Message received — " + SITE_NAME;
-  } else   if (page === "home") {
+  } else if (page === "home") {
     document.title = SITE_NAME + " — Historic home restoration contractors";
   }
 
@@ -26,6 +26,39 @@
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   }
+
+  function realLink(value) {
+    var link = typeof value === "string" ? value.trim() : "";
+    if (!link || link === "#") return "";
+    return link;
+  }
+
+  document.querySelectorAll("[data-stripe='featured']").forEach(function (el) {
+    var href = realLink(typeof STRIPE_FEATURED_LINK === "string" ? STRIPE_FEATURED_LINK : "");
+    if (!href) {
+      href = document.getElementById("listing-form") ? "#listing-form" : "contractors.html#listing-form";
+      el.removeAttribute("target");
+      el.removeAttribute("rel");
+    } else if (/^https?:\/\//i.test(href)) {
+      el.target = "_blank";
+      el.rel = "noopener noreferrer";
+    }
+    el.href = href;
+  });
+
+  document.querySelectorAll("[data-stripe='portal']").forEach(function (el) {
+    var href = realLink(typeof STRIPE_PORTAL_LINK === "string" ? STRIPE_PORTAL_LINK : "");
+    if (!href) {
+      el.hidden = true;
+      return;
+    }
+    el.hidden = false;
+    el.href = href;
+    if (/^https?:\/\//i.test(href)) {
+      el.target = "_blank";
+      el.rel = "noopener noreferrer";
+    }
+  });
 
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var revealNodes = document.querySelectorAll(".reveal");

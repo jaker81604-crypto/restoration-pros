@@ -46,7 +46,8 @@ All of these live in `js/config.js`:
 | `SITE_DOMAIN` | Domain text on the share image. Current value: `craftandcornice.com` |
 | `SITE_ORIGIN` | Public origin with no trailing slash. Current value: `https://craftandcornice.com` |
 | `SITE_DESCRIPTION` | Default description for link previews |
-| `STRIPE_FEATURED_LINK` | Checkout URL for the Get Featured button. Placeholder: `#` |
+| `STRIPE_FEATURED_LINK` | Checkout URL for the Get Featured button. Placeholder: `#`, which sends the button to the listing form. |
+| `STRIPE_PORTAL_LINK` | Stripe Customer Portal URL for “Manage or cancel subscription.” Placeholder: `#`, which hides that link. |
 | `CONTACT_EMAIL` | Inbox for the free-listing form. |
 | `FEATURED_MONTHLY_PRICE` | Price shown on the contractors page. Default: `$39/month` |
 

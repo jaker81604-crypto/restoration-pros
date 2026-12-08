@@ -45,10 +45,17 @@
 
   <main>
     <section class="hero">
-      <div class="wrap narrow">
+      <div class="wrap narrow" id="thanks-default">
         <p class="eyebrow">Listing request</p>
         <h1>Thank you</h1>
         <p class="lede">Your message was received. If you asked for a correction or a removal, the listing will be updated.</p>
+        <p><a href="index.html">Back to the directory</a></p>
+      </div>
+      <div class="wrap narrow" id="thanks-featured" hidden>
+        <p class="eyebrow">Featured</p>
+        <h1>You're Featured!</h1>
+        <p class="lede">Payment received. Your listing will be upgraded within 24 hours. A receipt is on its way to your email.</p>
+        <p class="portal-row"><a data-stripe="portal" href="#" hidden>Manage or cancel subscription</a></p>
         <p><a href="index.html">Back to the directory</a></p>
       </div>
     </section>
@@ -63,6 +70,7 @@
 
   <script src="js/config.js"></script>
   <script src="js/common.js"></script>
+  <script src="js/thanks.js"></script>
   <!--
     GoatCounter analytics (optional, off until you uncomment the script).
     1. Create a site at https://www.goatcounter.com/ and copy your site code.
