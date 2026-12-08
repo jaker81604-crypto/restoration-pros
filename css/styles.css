@@ -1,17 +1,17 @@
 @font-face {
-  font-family: "Syne";
+  font-family: "Space Grotesk";
   font-style: normal;
-  font-weight: 700;
+  font-weight: 600;
   font-display: swap;
-  src: url("../assets/fonts/syne-700-normal.woff2") format("woff2");
+  src: url("../assets/fonts/space-grotesk-600-normal.woff2") format("woff2");
 }
 
 @font-face {
-  font-family: "Syne";
+  font-family: "Space Grotesk";
   font-style: normal;
-  font-weight: 800;
+  font-weight: 700;
   font-display: swap;
-  src: url("../assets/fonts/syne-800-normal.woff2") format("woff2");
+  src: url("../assets/fonts/space-grotesk-700-normal.woff2") format("woff2");
 }
 
 @font-face {
@@ -55,7 +55,7 @@
   --copper: #ff5c39;
   --copper-deep: #e23b22;
   --ink: #140c09;
-  --display: "Syne", "Segoe UI", sans-serif;
+  --display: "Space Grotesk", "Segoe UI", sans-serif;
   --serif: "Fraunces", Palatino, Georgia, serif;
   --sans: "Source Sans 3", "Segoe UI", sans-serif;
   --max: 72rem;
@@ -90,14 +90,15 @@ img, svg { max-width: 100%; }
 
 h1, h2, h3, .brand, .spot-title, .city-name, .stat-num, .step-no, .price {
   font-family: var(--display);
-  font-weight: 800;
-  letter-spacing: -0.045em;
-  line-height: 0.96;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.12;
 }
 
 h1 {
-  margin: 0 0 0.7rem;
-  font-size: clamp(2.7rem, 11vw, 6.4rem);
+  margin: 0 0 0.85rem;
+  font-size: clamp(2.25rem, 8.6vw, 3.15rem);
+  line-height: 1.12;
 }
 
 h2 {
@@ -430,8 +431,8 @@ input::placeholder, textarea::placeholder { color: #b3a496; opacity: 1; }
   font-family: var(--serif);
   font-weight: 500;
   font-size: clamp(1.7rem, 4.5vw, 2.6rem);
-  letter-spacing: -0.03em;
-  line-height: 1.2;
+  letter-spacing: 0;
+  line-height: 1.25;
 }
 .why p:last-child { max-width: 40rem; color: var(--muted); }
 
@@ -709,6 +710,8 @@ fieldset {
     padding: 6rem 0 2.5rem;
     max-width: 46rem;
   }
+
+  h1 { font-size: clamp(3.4rem, 5.6vw, 5.4rem); line-height: 1.08; }
 }
 
 @media (min-width: 1040px) {
